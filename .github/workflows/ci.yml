@@ -9,18 +9,18 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Baixar o código
+      - name: Checkout code
         uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608
 
       - name: Build
-        run: echo "Build realizado com sucesso!"
+        run: echo "Build completed successfully!"
 
-      - name: Executar testes
+      - name: Run tests
         run: bash test.sh
 
-      - name: Verificar README
+      - name: Check README
         run: test -f README.md
 
-      - name: Verificar segredos
+      - name: Scan for secrets
         uses: gitleaks/gitleaks-action@v2
 
