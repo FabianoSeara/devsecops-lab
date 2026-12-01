@@ -22,7 +22,7 @@ def security_headers(response):
 
 @app.route("/")
 def home():
-    return "Minha primeira aplicação web no laboratório DevSecOps!"
+    return "My first web app in the DevSecOps lab!"
 
 if __name__ == "__main__":
     app.run(host="127.0.0.1", port=5000)
